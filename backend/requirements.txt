@@ -13,3 +13,4 @@ beautifulsoup4==4.15.0
 lxml==6.2.1
 dnspython==2.9.2
 gunicorn==27.0.1
+packaging
